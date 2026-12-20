@@ -1,0 +1,19 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="600" fill="#0a0a0a"/>
+  <defs>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#b91c1c;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#7f1d1d;stop-opacity:0.2"/>
+    </linearGradient>
+  </defs>
+  <path d="M 50 300 Q 150 100 250 300 T 450 300" fill="none" stroke="url(#lineGrad)" stroke-width="3"/>
+  <circle cx="100" cy="280" r="12" fill="#b91c1c"/>
+  <circle cx="220" cy="320" r="12" fill="#b91c1c"/>
+  <circle cx="340" cy="280" r="12" fill="#b91c1c"/>
+  <circle cx="460" cy="320" r="12" fill="#b91c1c"/>
+  <text x="300" y="180" font-family="Georgia, serif" font-size="40" font-weight="bold" fill="#f5f5f0" text-anchor="middle">02</text>
+  <text x="300" y="420" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#f5f5f0" text-anchor="middle">Small Circles</text>
+  <text x="300" y="470" font-family="Georgia, serif" font-size="14" fill="#a1a198" text-anchor="middle" letter-spacing="0.2em">4-6 people · intimate groups</text>
+  <rect x="220" y="520" width="160" height="40" fill="none" stroke="#b91c1c" stroke-width="1.5" rx="3"/>
+  <text x="300" y="546" font-family="Georgia, serif" font-size="13" fill="#b91c1c" text-anchor="middle">Join circle</text>
+</svg>

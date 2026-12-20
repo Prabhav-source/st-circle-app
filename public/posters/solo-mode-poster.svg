@@ -1,0 +1,23 @@
+<svg width="600" height="800" viewBox="0 0 600 800" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="800" fill="#0a0a0a"/>
+  <defs>
+    <radialGradient id="soloRadial" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#b91c1c;stop-opacity:0.25"/>
+      <stop offset="100%" style="stop-color:#b91c1c;stop-opacity:0.05"/>
+    </radialGradient>
+  </defs>
+  <circle cx="300" cy="400" r="280" fill="url(#soloRadial)"/>
+  <line x1="60" y1="120" x2="540" y2="120" stroke="#2a2a2a" stroke-width="2"/>
+  <line x1="60" y1="160" x2="540" y2="160" stroke="#2a2a2a" stroke-width="1"/>
+  <text x="300" y="260" font-family="Georgia, serif" font-size="56" font-weight="bold" fill="#f5f5f0" text-anchor="middle">SOLO</text>
+  <text x="300" y="330" font-family="Georgia, serif" font-size="56" font-weight="bold" fill="#b91c1c" text-anchor="middle">MODE</text>
+  <rect x="180" y="380" width="240" height="2" fill="#b91c1c"/>
+  <text x="300" y="440" font-family="Georgia, serif" font-size="20" fill="#f5f5f0" text-anchor="middle">Go alone, find your circle</text>
+  <text x="300" y="480" font-family="Georgia, serif" font-size="14" fill="#a1a198" text-anchor="middle" letter-spacing="0.2em">Real-time solo attendee matching</text>
+  <circle cx="180" cy="560" r="45" fill="none" stroke="#b91c1c" stroke-width="2"/>
+  <text x="180" y="565" font-family="Georgia, serif" font-size="24" fill="#b91c1c" text-anchor="middle">?</text>
+  <circle cx="420" cy="560" r="45" fill="#b91c1c"/>
+  <text x="420" y="565" font-family="Georgia, serif" font-size="24" fill="#f5f5f0" text-anchor="middle">✓</text>
+  <rect x="200" y="640" width="200" height="50" fill="#b91c1c" rx="5"/>
+  <text x="300" y="670" font-family="Georgia, serif" font-size="16" fill="#f5f5f0" text-anchor="middle" font-weight="bold">Enter SOLO MODE</text>
+</svg>
